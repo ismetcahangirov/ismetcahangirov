@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330" role="img" aria-labelledby="t d">
   <title id="t">Most used languages</title>
-  <desc id="d">TypeScript 55.3%, Java 23.3%, Python 6.28%, Go 4.76%, JavaScript 3.56%, C# 2.46%, Rust 1.51%, CSS 1.12%, SCSS 0.47%, PLpgSQL 0.44%, Other 0.83%</desc>
+  <desc id="d">TypeScript 55.3%, Java 23.2%, Python 6.28%, Go 4.75%, JavaScript 3.57%, C# 2.46%, Rust 1.51%, CSS 1.12%, SCSS 0.47%, PLpgSQL 0.44%, Other 0.83%</desc>
   <style>
     .card { fill: #ffffff; stroke: #d0d7de; }
     .title { font: 600 20px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #00ADB5; }
@@ -17,7 +17,7 @@
   <text x="28" y="44" class="title">Most Used Languages</text>
   <text x="28" y="68" class="sub">Across 68 repositories · personal + 1 organization</text>
   <clipPath id="bar"><rect x="28" y="92" width="744" height="12" rx="6"/></clipPath>
-  <g clip-path="url(#bar)"><rect x="28.00" y="92" width="411.61" height="12" fill="#3178c6"/><rect x="439.61" y="92" width="173.00" height="12" fill="#b07219"/><rect x="612.62" y="92" width="46.71" height="12" fill="#3572A5"/><rect x="659.32" y="92" width="35.38" height="12" fill="#00ADD8"/><rect x="694.70" y="92" width="26.49" height="12" fill="#f1e05a"/><rect x="721.19" y="92" width="18.31" height="12" fill="#7355dd"/><rect x="739.50" y="92" width="11.23" height="12" fill="#dea584"/><rect x="750.73" y="92" width="8.36" height="12" fill="#663399"/><rect x="759.09" y="92" width="3.53" height="12" fill="#c6538c"/><rect x="762.62" y="92" width="3.24" height="12" fill="#336790"/><rect x="765.86" y="92" width="6.14" height="12" fill="#6e7681"/></g>
+  <g clip-path="url(#bar)"><rect x="28.00" y="92" width="411.58" height="12" fill="#3178c6"/><rect x="439.58" y="92" width="172.97" height="12" fill="#b07219"/><rect x="612.55" y="92" width="46.70" height="12" fill="#3572A5"/><rect x="659.25" y="92" width="35.37" height="12" fill="#00ADD8"/><rect x="694.63" y="92" width="26.57" height="12" fill="#f1e05a"/><rect x="721.20" y="92" width="18.30" height="12" fill="#7355dd"/><rect x="739.50" y="92" width="11.23" height="12" fill="#dea584"/><rect x="750.73" y="92" width="8.36" height="12" fill="#663399"/><rect x="759.09" y="92" width="3.53" height="12" fill="#c6538c"/><rect x="762.62" y="92" width="3.24" height="12" fill="#336790"/><rect x="765.86" y="92" width="6.14" height="12" fill="#6e7681"/></g>
   <g transform="translate(28.00 138)">
     <circle cx="6" cy="0" r="6" fill="#3178c6"/>
     <text x="22" y="5" class="name">TypeScript</text>
@@ -26,7 +26,7 @@
   <g transform="translate(28.00 168)">
     <circle cx="6" cy="0" r="6" fill="#b07219"/>
     <text x="22" y="5" class="name">Java</text>
-    <text x="348.00" y="5" class="pct" text-anchor="end">23.3%</text>
+    <text x="348.00" y="5" class="pct" text-anchor="end">23.2%</text>
   </g>
   <g transform="translate(28.00 198)">
     <circle cx="6" cy="0" r="6" fill="#3572A5"/>
@@ -36,12 +36,12 @@
   <g transform="translate(28.00 228)">
     <circle cx="6" cy="0" r="6" fill="#00ADD8"/>
     <text x="22" y="5" class="name">Go</text>
-    <text x="348.00" y="5" class="pct" text-anchor="end">4.76%</text>
+    <text x="348.00" y="5" class="pct" text-anchor="end">4.75%</text>
   </g>
   <g transform="translate(28.00 258)">
     <circle cx="6" cy="0" r="6" fill="#f1e05a"/>
     <text x="22" y="5" class="name">JavaScript</text>
-    <text x="348.00" y="5" class="pct" text-anchor="end">3.56%</text>
+    <text x="348.00" y="5" class="pct" text-anchor="end">3.57%</text>
   </g>
   <g transform="translate(28.00 288)">
     <circle cx="6" cy="0" r="6" fill="#7355dd"/>
